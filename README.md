@@ -1,5 +1,9 @@
 # KenyaPayroll
 
+[![CI](https://github.com/smartjef/kenya-payroll/actions/workflows/ci.yml/badge.svg)](https://github.com/smartjef/kenya-payroll/actions/workflows/ci.yml)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+![.NET 8 | 10](https://img.shields.io/badge/.NET-8%20%7C%2010-512BD4)
+
 Kenyan gross-to-net payroll for .NET: **PAYE, NSSF, SHIF, the Affordable Housing Levy and NITA**, on one payslip.
 
 - **Rates are data, not code.** Each version of the law is a dated JSON file. A payslip uses the version in force on
@@ -16,10 +20,14 @@ Kenyan gross-to-net payroll for .NET: **PAYE, NSSF, SHIF, the Affordable Housing
 
 ## Install
 
+It isn't on NuGet yet. Until it is, add the project to your solution:
+
 ```bash
-dotnet add package KenyaPayroll
+git clone https://github.com/smartjef/kenya-payroll.git
+dotnet add reference kenya-payroll/src/KenyaPayroll/KenyaPayroll.csproj
 ```
 
+or download the `.nupkg` from the latest [CI run](https://github.com/smartjef/kenya-payroll/actions/workflows/ci.yml).
 It targets .NET 8 and .NET 10 and has no dependencies.
 
 ## Use
