@@ -1,0 +1,29 @@
+name: Rate or rule change
+description: A statutory rate, band, cap or rule is different from what the library uses
+labels: [rates]
+body:
+  - type: input
+    id: what
+    attributes:
+      label: What changed
+      placeholder: "SHIF minimum, PAYE band 3, NSSF upper earnings limit…"
+    validations:
+      required: true
+  - type: input
+    id: from
+    attributes:
+      label: From which pay date
+      placeholder: "2027-07-01"
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source (link)
+      description: A KRA, NSSF or SHA notice, the Finance Act or a gazette notice
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: A worked example, if you have one

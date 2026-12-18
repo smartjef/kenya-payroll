@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net10.0</TargetFrameworks>
+    <RootNamespace>KenyaPayroll</RootNamespace>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Version>0.1.0</Version>
+    <PackageId>KenyaPayroll</PackageId>
+    <Authors>KenyaPayroll contributors</Authors>
+    <Description>Kenyan gross-to-net payroll for .NET: PAYE, NSSF, SHIF, Affordable Housing Levy and NITA, with dated rate tables kept as data, not code. Pure functions, no I/O.</Description>
+    <PackageTags>kenya;payroll;paye;kra;nssf;shif;housing-levy;tax</PackageTags>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <RepositoryType>git</RepositoryType>
+    <PublishRepositoryUrl>true</PublishRepositoryUrl>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Rules\*.json" LogicalName="KenyaPayroll.Rules.%(Filename)%(Extension)" />
+    <None Include="..\..\README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+</Project>

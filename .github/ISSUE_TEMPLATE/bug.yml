@@ -1,0 +1,23 @@
+name: Wrong figure
+description: A payslip comes out different from what the law says
+labels: [bug]
+body:
+  - type: textarea
+    id: input
+    attributes:
+      label: Input
+      description: Pay date, earnings and deductions. Use invented names.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected figures, and how you worked them out
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What the library gives
+    validations:
+      required: true

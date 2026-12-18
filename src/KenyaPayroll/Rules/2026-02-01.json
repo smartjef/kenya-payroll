@@ -1,0 +1,35 @@
+{
+  "country": "KE",
+  "effectiveFrom": "2026-02-01",
+  "effectiveTo": null,
+  "verified": false,
+  "verificationNote": "TO BE VERIFIED against KRA, NSSF and SHA notices and the Finance Act before any live payroll. Taken from secondary sources on 14 December 2026.",
+  "sources": [
+    "KRA PAYE guidance and Tax Laws (Amendment) Act 2024 (SHIF and Housing Levy deductible from 27 December 2024)",
+    "NSSF Act 2013, year 4 rates from February 2026 (secondary summaries)",
+    "Social Health Insurance Act 2023; Affordable Housing Act 2024; Industrial Training Act"
+  ],
+  "currency": "KES",
+  "paye": {
+    "bands": [
+      { "upTo": 24000, "rate": 0.10 },
+      { "upTo": 32333, "rate": 0.25 },
+      { "upTo": 500000, "rate": 0.30 },
+      { "upTo": 800000, "rate": 0.325 },
+      { "upTo": null, "rate": 0.35 }
+    ],
+    "personalRelief": 2400,
+    "insuranceReliefRate": 0.15,
+    "insuranceReliefCap": 5000,
+    "retirementContributionCap": 30000,
+    "retirementCapIncludesNssf": true,
+    "postRetirementMedicalCap": 15000,
+    "mortgageInterestCap": 30000,
+    "disabilityExemption": 150000
+  },
+  "nssf": { "rate": 0.06, "employerRate": 0.06, "lowerEarningsLimit": 9000, "upperEarningsLimit": 108000 },
+  "shif": { "rate": 0.0275, "minimum": 300, "deductibleForPaye": true },
+  "housingLevy": { "rate": 0.015, "employerRate": 0.015, "deductibleForPaye": true },
+  "nita": { "employerAmountPerEmployee": 50 },
+  "deductionLimit": { "maximumShareOfWages": 0.6666666666666666666666666667, "note": "Employment Act: total deductions not to exceed two-thirds of wages [advocate to confirm]" }
+}

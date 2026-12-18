@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KenyaPayroll/KenyaPayroll.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KenyaPayroll.Tests/KenyaPayroll.Tests.csproj" />
+  </Folder>
+  <Folder Name="/samples/">
+    <Project Path="samples/Quickstart/Quickstart.csproj" />
+  </Folder>
+</Solution>
